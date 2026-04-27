@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "autoconf-archive-2024.10.16.tar.xz",
+      "gost12": "d0e543678293cb7c352ef1ce0154879192b6a4cd49b5ea7636a290c4d89ee2ec",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "autoconf-archive-2024.10.16.tar.xz",
+      "remote_url": "http://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+      "sha256": "7bcd5d001916f3a50ed7436f4f700e3d2b1bade3ed803219c592d62502a57363",
+      "size": 677768,
+      "token": "http://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+      "wanted": "autoconf-archive-2024.10.16.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "autoconf-archive",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2024.10.16-1",
+    "name": "autoconf-archive",
+    "release": "1",
+    "version": "2024.10.16"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "autoconf-archive.spec",
+    "gost12": "c31210a4b84d9e2ca654039970afe1d1e97e27d99d61211a8d78b1d2d4cc5ee9",
+    "preprocessed_sha256": "4e2e6625bd509f05b4be5f8bbbbbfe35e544d5a7b3b0aa800d3c0546decc85d0",
+    "sha256": "db24ca7af09aa162a8884193cc5655276f1ee6f9e18dd20ad0a1cb865f2697e3"
+  }
+}

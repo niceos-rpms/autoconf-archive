@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:autoconf-archive:autoconf-archive:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "autoconf"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/autoconf-archive@2024.10.16-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b7cae4b29cac0595034d95a35e64ed6ce5844712a3ef3fde90fab9ef4a437c35",
+  "metadata_format": 2,
+  "package_dir": "autoconf-archive",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/autoconf-archive.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "autoconf-archive-2024.10.16.tar.xz",
+        "gost12": "d0e543678293cb7c352ef1ce0154879192b6a4cd49b5ea7636a290c4d89ee2ec",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "autoconf-archive-2024.10.16.tar.xz",
+        "remote_url": "http://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+        "sha256": "7bcd5d001916f3a50ed7436f4f700e3d2b1bade3ed803219c592d62502a57363",
+        "size": 677768,
+        "token": "http://ftp.gnu.org/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+        "wanted": "autoconf-archive-2024.10.16.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2024.10.16-1",
+    "gost12": "c31210a4b84d9e2ca654039970afe1d1e97e27d99d61211a8d78b1d2d4cc5ee9",
+    "license": "GPL-2.0-or-later WITH Autoconf-exception-macro AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Autoconf-exception-macro AND GFDL-1.3-or-later AND LGPL-3.0-or-later WITH Autoconf-exception-macro AND LGPL-2.1-or-later AND BSD-2-Clause AND BSD-3-Clause AND FSFAP AND FSFAP-no-warranty-disclaimer AND FSFULLR",
+    "name_tag": "autoconf-archive",
+    "preprocessed_sha256": "4e2e6625bd509f05b4be5f8bbbbbfe35e544d5a7b3b0aa800d3c0546decc85d0",
+    "release": "1",
+    "sha256": "db24ca7af09aa162a8884193cc5655276f1ee6f9e18dd20ad0a1cb865f2697e3",
+    "summary": "Archive of additional Autoconf macros",
+    "url": "http://www.gnu.org/software/autoconf-archive",
+    "version": "2024.10.16"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}

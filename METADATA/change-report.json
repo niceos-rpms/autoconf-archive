@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "autoconf-archive",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2024.10.16-1",
+        "old": "2024.10.16-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "autoconf-archive",
+        "old": "autoconf-archive"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2024.10.16",
+        "old": "2024.10.16"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "autoconf-archive-2024.10.16.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "db24ca7af09aa162a8884193cc5655276f1ee6f9e18dd20ad0a1cb865f2697e3",
+      "exists_in_core": true,
+      "new_sha256": "db24ca7af09aa162a8884193cc5655276f1ee6f9e18dd20ad0a1cb865f2697e3",
+      "old_lock_sha256": "db24ca7af09aa162a8884193cc5655276f1ee6f9e18dd20ad0a1cb865f2697e3"
+    },
+    "spec_file": "autoconf-archive.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "autoconf-archive",
+  "run_id": "20260427T175349Z"
+}
